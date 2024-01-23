@@ -47,6 +47,9 @@ You can simplify it by using `Voice.ListenForPhrases` (notice the s at the end)
 Voice.ListenForPhrases(new string[] { "my cool phrase", "my epic phrase" }, (message) => {
     Plugin.logger.LogInfo("do thing");
 });
+Voice.ListenForPhrases(new string[] { "my other cool phrase", "my other epic phrase" }, (message) => {
+    Plugin.logger.LogInfo("do other thing");
+}, .5f);
 ```
 This binds multiple phrases to the same action. If you want voice phrases to do different things then you'll want to keep them seperate.
 
