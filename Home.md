@@ -1,2 +1,3 @@
 Welcome to the VoiceRecognitionAPI wiki!
-This is still a wip so expect things to be broken!
+
+Need help fixing Voice Recognition? Go to the [trouble shooting page](https://github.com/LoafOrc/VoiceRecognitionAPI/wiki/Troubleshooting).
