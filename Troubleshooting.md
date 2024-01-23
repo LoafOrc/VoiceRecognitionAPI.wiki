@@ -18,6 +18,10 @@ VoiceRecognitionAPI doesn't use your microphone set in-game! Instead you'll need
 Make sure to also turn your microphone up and try speaking clearer!
 
 ### None of that helped me
-ONLY TRY THIS WHEN YOU HAVE TRIED EVERYTHING ABOVE.
+**ONLY TRY THIS WHEN YOU HAVE TRIED EVERYTHING ABOVE.**
 
-If that doesn't help edit your `BepInEx.cfg` file (using a mod manager will work for this as well) and find the `[Logging.Console]` section. Make sure to set `Enabled = true` and then set `LogLevels = Fatal, Error, Warning, Message, Info, Debug`. A bunch more information will be provided.
+If that doesn't help edit your `BepInEx.cfg` file (using a mod manager will work for this as well) and find the `[Logging.Console]` section. Make sure to set `Enabled = true` and then set `LogLevels = Fatal, Error, Warning, Message, Info, Debug`. A bunch more information will be provided, then reproduce the error/issue and send your log file to the mod developer. Keep in mind looking through a log file is a long task so the mod developer may not get back to you immediately.
+
+**ONLY IF THE MOD DEVELOPER SAYS SO.**
+
+If it isn't an issue with the mod itself and the mod developer has confirmed it's a VoiceRecognitionAPI issue then you can create a [new github issue](https://github.com/LoafOrc/VoiceRecognitionAPI/issues). **It is expected that you check if the issue already exists.** You will also be required to share your Speech Recognition Settings, latest log, modset and other relevant config.
